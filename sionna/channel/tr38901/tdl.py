@@ -11,7 +11,7 @@
 #
 """Tapped delay line (TDL) channel model from 3GPP TR38.901 specification"""
 
-import core.runtime as _runtime
+# import core.runtime as _runtime  # unused; breaks `import sionna` outside deep-echo
 
 
 import json
